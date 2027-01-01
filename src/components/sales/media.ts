@@ -1,0 +1,12 @@
+import kit from '@/assets/kit-final.asset.json';
+import play from '@/assets/play.asset.json';
+import t0 from '@/assets/theme-0.asset.json';
+import t1 from '@/assets/theme-1.asset.json';
+import t2 from '@/assets/theme-2.asset.json';
+import t3 from '@/assets/theme-3.asset.json';
+import t4 from '@/assets/theme-4.asset.json';
+import t5 from '@/assets/theme-5.asset.json';
+import b0 from '@/assets/bonus-0.asset.json';
+import b1 from '@/assets/bonus-1.asset.json';
+import b2 from '@/assets/bonus-2.asset.json';
+export const media = { kit: kit.url, play: play.url, themes: [t0.url,t1.url,t2.url,t3.url,t4.url,t5.url], bonuses: [b0.url,b1.url,b2.url] };

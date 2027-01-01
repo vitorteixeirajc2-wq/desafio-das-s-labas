@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Keep the sales page in the single TanStack `/` route with presentation components under `src/components/sales`; this preserves the fixed commercial order.
+- Resolve angles from router search during SSR, never from a post-mount effect, and retain unknown query parameters for attribution.
+- The checkout is visual only until a server-side Pagar.me integration is configured; never send card fields to tracking, browser storage, or an unconfigured endpoint.
